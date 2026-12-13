@@ -16,7 +16,11 @@ A desktop chess application built with a multi-language architecture, featuring 
 *   **Build System**: Maven
 *   **Integration**: GraalVM
 
+### 🔊 Audio Assets
+The `.wav` sound effects used in the game were generated programmatically using the Python script located in [scripts/generate_sounds.py](scripts/generate_sounds.py).
+
 ### 🚀 How to run it
 *   Open the project in NetBeans (or your preferred IDE).
+*   Make sure you also copy the `pieces` and `sounds` folders.
 *   Clean and Build the project using Maven.
 *   Run the `Launcher` class to start the game.
