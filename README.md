@@ -1,4 +1,4 @@
-## ♔♟️ PolyChess
+## ♔ PolyChess
 **A simple JavaFX implementation of chess, powered by GraalVM.**
 
 ### 📖 Project Overview
