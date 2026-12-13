@@ -1,20 +1,22 @@
-## PolyChess
+## 🎲 PolyChess
+**A simple JavaFX implementation of chess, powered by GraalVM.**
 
+### 📖 Project Overview
 A desktop chess application built with a multi-language architecture, featuring a JavaFX graphical user interface, JavaScript rule validation, and a Python-powered AI opponent.
 
-### Features
+### ✨ Features
 * **Interactive GUI:** Clean desktop interface built with JavaFX.
 * **Rule Validation:** Full chess board state management and legal move verification handled via JavaScript.
 * **AI Opponent:** Computer move calculation and strategy powered by Python.
 * **Move History:** Live side panel displaying the game's move log in standard algebraic chess notation.
 
-### Architecture & Tech Stack
-* **Java (JavaFX):** Main application entry point, desktop window management, board rendering, and move log UI.
-* **JavaScript:** Core chess engine rules, piece movement logic, and legal move validation.
-* **Python:** AI decision-making and move evaluation.
+### 🛠️ Tech Stack & Architecture
+*   **Languages**: Java, JavaScript and Python
+*   **GUI Framework**: JavaFX
+*   **Build System**: Maven
+*   **Integration**: GraalVM
 
-### Prerequisites
-To run this project locally, ensure you have the following installed:
-* **Java JDK** (with JavaFX configured)
-* **Python 3.x**
-* **NetBeans IDE** (recommended for building and running)
+### 🚀 How to run it
+*   Open the project in NetBeans (or your preferred IDE).
+*   Clean and Build the project using Maven.
+*   Run the `Launcher` class to start the game.
